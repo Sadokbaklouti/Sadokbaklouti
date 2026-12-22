@@ -9,7 +9,7 @@ Welcome to my GitHub profile! I am a passionate student and developer deeply inv
 
 | Domain | Technologies |
 | --- | --- |
-| **Languages** | Python, PHP, SQL |
+| **Languages** | Python, PHP, SQL , Java|
 | **Data Analysis** | Pandas, NumPy, Matplotlib, Seaborn |
 | **Machine Learning** | Scikit-Learn (K-Means, Naive Bayes, SVM), Frameworks |
 | **Databases** | SQLite3, PostgreSQL, MySQL |
@@ -19,7 +19,7 @@ Welcome to my GitHub profile! I am a passionate student and developer deeply inv
 
 ## 📂 Featured Projects
 
-### ✈️ [Flight Reservation Analysis (SQL & Pandas)](https://github.com/Sadokbaklouti/YOUR-REPO-NAME)
+### ✈️ [Flight Reservation Analysis (SQL & Pandas)](https://github.com/Sadokbaklouti/flights-)
 A comprehensive relational database analysis using SQLite3 and Pandas. Solved core business problems ranging from tracking revenue per destination to identifying high-value customer segments using advanced SQL queries and sous-requêtes.
 
 ### 🏦 [Household Financial Segmentation (K-Means Clustering)](https://github.com/Sadokbaklouti/YOUR-REPO-NAME)
