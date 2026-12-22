@@ -22,14 +22,12 @@ Welcome to my GitHub profile! I am a passionate student and developer deeply inv
 ### ✈️ [Flight Reservation Analysis (SQL & Pandas)](https://github.com/Sadokbaklouti/flights-)
 A comprehensive relational database analysis using SQLite3 and Pandas. Solved core business problems ranging from tracking revenue per destination to identifying high-value customer segments using advanced SQL queries and sous-requêtes.
 
-### 🏦 [Household Financial Segmentation (K-Means Clustering)](https://github.com/Sadokbaklouti/YOUR-REPO-NAME)
+### 🏦 [Household Financial Segmentation (K-Means Clustering)](https://github.com/Sadokbaklouti/clustering-two-features)
 An unsupervised machine learning project using the Federal Reserve's SCF dataset. Built a K-Means pipeline to segment credit-fearful households based on debt ratios and real estate assets to isolate unique economic profiles.
 
-### 📨 [YouTube Comment Spam Filter (Multinomial Naive Bayes)](https://github.com/Sadokbaklouti/YOUR-REPO-NAME)
+### 📨 [YouTube Comment Spam Filter (Multinomial Naive Bayes)](https://github.com/Sadokbaklouti/Naive_Bayes)
 An NLP text classification application that processes raw textual sequences into Bag-of-Words sparse arrays, training a high-precision Naive Bayes model to automatically filter promotional spam out of video feeds with **94% accuracy**.
 
-### 🎯 [Social Media Ad Campaign Classifier (Linear SVC)](https://github.com/Sadokbaklouti/YOUR-REPO-NAME)
-A supervised learning application utilizing Support Vector Machines to predict ad campaign conversion rates based on demographic inputs, featuring optimized feature scaling pipelines.
 
 ---
 
